@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <a class="active" href="/portfolio-lab/index.html">Home</a>
+    <a href="/portfolio-lab/portfolio.html">Portfolio</a>
+    <a href="/portfolio-lab/projects.html">Projects</a>
+    <a href="/portfolio-lab/contact.html">Contact</a>
+  </nav>
+
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="page-header">
+      <h1 class="page-title">My Projects</h1>
+    </header>
+
+    <div class="portfolio-grid">
+
+      <!-- NEREKA Project -->
+      <section class="portfolio-section full-width">
+        <h2 class="section-title">NEREKA – Exclusive Campus Marketplace</h2>
+        <p>
+          A group-developed internal buy-and-sell web platform exclusively for Michaelean students, inspired by
+          Facebook Marketplace. The system provides a safe digital space for students to exchange goods and services
+          within the campus community.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="highlight-title">Key Features</div>
+            <div class="highlight-desc">
+              Secure user authentication, intuitive UI/UX design, and safe buyer–seller communication
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Tech Stack</div>
+            <div class="highlight-desc">
+              HTML, CSS, JavaScript
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Tools Used</div>
+            <div class="highlight-desc">
+              Visual Studio Code, Canva
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Status</div>
+            <div class="highlight-desc">
+              Ongoing implementation as a digital campus marketplace
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WALLEAN Project -->
+      <section class="portfolio-section">
+        <h2 class="section-title">WALLEAN – Student Mobile Wallet App</h2>
+        <p>
+          A mobile wallet application designed to support campus-related financial transactions and promote
+          a cashless environment for Michaelean students.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="highlight-title">Core Functions</div>
+            <div class="highlight-desc">
+              Balance checking, withdrawals, payments, and transaction history
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Platform</div>
+            <div class="highlight-desc">
+              Native Android Application
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Tech Stack</div>
+            <div class="highlight-desc">
+              Kotlin
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Development Tool</div>
+            <div class="highlight-desc">
+              Android Studio
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ATM Project -->
+      <section class="portfolio-section">
+        <h2 class="section-title">ATM Simulation System (C++)</h2>
+        <p>
+          A console-based ATM simulation developed as a first-year final project. This system demonstrates
+          fundamental banking operations while reinforcing core programming concepts in C++.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="highlight-title">Features</div>
+            <div class="highlight-desc">
+              User authentication, balance inquiry, cash withdrawal, and deposit
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Programming Language</div>
+            <div class="highlight-desc">
+              C++
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Concepts Applied</div>
+            <div class="highlight-desc">
+              Control structures, functions, and basic file handling
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-title">Academic Level</div>
+            <div class="highlight-desc">
+              First Year – Pre-Second Year Final Project
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© Escueta Reimar | BSCS - 4 | Saint Michael’s College of Laguna</p>
+  </footer>
+
+  <!-- Animation Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelector('.main-content').style.opacity = '0';
+      document.querySelector('.main-content').style.animation = 'fadeIn 1s ease-out forwards';
+
+      const sections = document.querySelectorAll('.portfolio-section');
+      sections.forEach((section, index) => {
+        section.style.opacity = '0';
+        section.style.transform = 'translateY(20px)';
+        section.style.animation = `fadeIn 0.5s ease-out ${index * 0.15 + 0.3}s forwards`;
+      });
+    });
+  </script>
+
+</body>
+
+</html>
